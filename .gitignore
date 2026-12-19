@@ -32,3 +32,13 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Local applicant data and exports
+.DS_Store
+/server/spreadsheets_backup.csv
+/server/jobs_db.json
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
